@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    overflow-x: hidden;
+ 
+}
+
+header{
+    width:1600px;
+    max-width: 100%;
+    background-image: url('../images/banner/banner1.png');
+    justify-items: right;
+    align-items: center;
+    height: auto;
+ }
+ header h2{
+    font:bold;
+    font-size: 65px;
+    color:#151414;
+    width:525px;
+    padding-top: 150px;
+
+ }
+
+ header p{
+    line-height: 26px;
+    font-size: 26px;
+    color: #444343;
+    overflow: hidden;
+    padding: 30px 75px 0px 0px;
+ }
+
+ header button{
+    background-color: #F15B22;
+    color: #FFFFFF;
+    border-style: none;
+    border-radius: 5px;
+    font: 700px;
+    font-size: 20px;
+    justify-items: right;
+    display: grid;
+    margin: 30px 425px 50px 0px;
+    padding: 12px 12px 12px 12px;
+    
+}
+
+.Hero-dev{
+    display: flex;
+    gap: 87px;
+    overflow: hidden;
+    padding: 120px 120px 120px 120px;
+}
+
+.Hero-dev.selection-img{
+  position: absolute;
+}
+Hero-dev.selection-img,div{
+     overflow: hidden;
+}
+
+.selection-info{
+   padding-top: 200px;
+}
+.selection-info h6{
+    font-size: 40px;
+    color:#151414 ;
+    font-style: bold;
+    width: 288px;
+    margin-bottom: 26px;
+}
+.selection-info p{
+    font-size: 16px;
+    color: #444343;
+   line-height: 26px;
+    font-style: regular;
+}
+.selection-info p i{ 
+    color: #16D887;
+    margin-right: 10px;
+    height: 24px;
+    width: 24px;
+}
+
+section .circle{
+width: 527.93px;
+height:527.93px;
+border-radius: 50%;
+background-color: rgba(241, 91, 34, 0.2);
+margin-top: -533px;
+margin-left: 23px;
+}
+
+.plan-hadding h1{
+     font-size: 40px;
+     text-align: center;
+}
+
+.plan-contener{
+    display: flex;
+    justify-content: center;
+     margin-top: 50px;
+     text-align: center;
+}
+.plan-contener img{
+    height: 92.96px;
+    width: 92.96px;
+}
+
+
+.plan-contener h4{
+    font-size: 30px;
+    color: #151414;
+    width: 270px;
+}
+
+.plan-contener p{
+    font-size: 25px;
+    color: #737272;
+}
+
+.mindset {
+margin-top: 120px;
+justify-content: center;
+display: grid;
+background-image: url('../images/watch.png');
+background-repeat: no-repeat;
+background-position: center;
+}
+
+    
+
+
